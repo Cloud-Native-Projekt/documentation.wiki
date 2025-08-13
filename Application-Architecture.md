@@ -1,7 +1,5 @@
 # Cloud‑Native Application & Kubernetes Architecture
 
-**Scope:** Application + Kubernetes only. A single **central Postgres** (optionally with PostGIS) where each microservice writes only to **its own tables** (or schema). Two microservices: **Weather** and **Geographical Area (Geo)**. No Terraform/Ansible/ArgoCD content in this document.
-
 ---
 
 ## 1) High‑Level Overview
